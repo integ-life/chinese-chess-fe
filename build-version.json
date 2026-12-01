@@ -2,9 +2,9 @@
   "schema": "integ.life/build-version/v1",
   "repository": "integ-life/chinese-chess",
   "service": "chinese-chess.integ.life",
-  "version": "git-34d7d69fc052",
-  "commit": "34d7d69fc052adadd8013700d357070800baba33",
-  "builtAt": "2026-11-08T02:04:57.037Z",
+  "version": "git-8c65ab878810",
+  "commit": "8c65ab8788101369cced1c3d31dd48f336be41d4",
+  "builtAt": "2026-12-01T14:08:59.536Z",
   "dirty": false,
   "uiVersion": "0.6.0"
 }
