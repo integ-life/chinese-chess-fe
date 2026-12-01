@@ -1,0 +1,1 @@
+import{a as e,r as t}from"./jsx-runtime-CDO3wmf-.js";import{Yt as n}from"./index-BTI__Cc9.js";var r=e(t(),1);function i(e,t){try{n(e,t)}catch{}}function a(e){(0,r.useEffect)(()=>{let t=document.title;return document.title=`${e} · 微课 — Integ.Life`,()=>{document.title=t}},[e])}export{a as n,i as t};
