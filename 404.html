@@ -19,7 +19,24 @@
     <meta name="twitter:description" content="Learn and play Xiangqi with courses, engines, analysis, online matches and a synced game library." />
     <meta name="twitter:image" content="https://chinese-chess.integ.life/og.png" />
     <link rel="canonical" href="https://chinese-chess.integ.life/" />
-  <script type="module" crossorigin src="/assets/index-DRwXepDv.js"></script>
+    <script>document.documentElement.classList.add('js')</script>
+    <style>.js #about { display: none } #about { max-width: 760px; margin: 0 auto; padding: 24px; font-family: system-ui, sans-serif; line-height: 1.6; color: #3b2a14 } #about h1 { font-size: 1.6em; font-weight: 700 } #about h2 { margin-top: 28px; font-size: 1.2em; font-weight: 700 } #about ul { list-style: disc; padding-left: 1.5em } #about dt { font-weight: 600; margin-top: 8px }</style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Chinese Chess · 中国象棋",
+      "alternateName": "Xiangqi",
+      "url": "https://chinese-chess.integ.life/",
+      "description": "Learn and play Xiangqi (Chinese chess): a learning path with short engine-checked micro-lessons, a daily puzzle, games against an engine at ten levels, friend rooms and online matches, analysis with annotations and a synced game library.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Web browser",
+      "inLanguage": ["zh-CN", "en", "es", "fr", "de", "id", "vi", "th", "ja", "ko"],
+      "image": "https://chinese-chess.integ.life/og.png",
+      "isPartOf": { "@type": "WebSite", "name": "Integ.Life", "url": "https://integ.life/" }
+    }
+    </script>
+  <script type="module" crossorigin src="/assets/index-DQakIebO.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-C6tpbvG4.js">
   <link rel="modulepreload" crossorigin href="/assets/react-Ce-DUgkZ.js">
   <link rel="modulepreload" crossorigin href="/assets/position-Bxci0NGE.js">
@@ -27,6 +44,38 @@
   <link rel="stylesheet" crossorigin href="/assets/index-D4SEXVvN.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- For readers without JavaScript (search engines, AI crawlers). React replaces all of #root; with JavaScript on it is hidden until then. Describe only what the app does. -->
+      <article id="about">
+        <h1>中国象棋 Chinese Chess：学棋、下棋、复盘</h1>
+        <p>一个学中国象棋（Xiangqi）的网页应用：从规则到独立复盘的学习路径、每节两三分钟的微课、每日棋局挑战、和电脑下棋、和朋友或在线对手对局、推演与批注，以及会同步的棋谱库。可以安装成应用，离线也能推演、写批注，联网后自动同步。登录 Integ.Life 账号后使用。</p>
+
+        <h2>能做什么</h2>
+        <ul>
+          <li><strong>学习路径与微课</strong>：杀法、战术组合、开局体系、中局概念、实用残局等阶段，其中有每节只练一个点、两三分钟就能做完的小课。每道题都经过引擎核对，只有一步好棋；许多局面取自高水平实战，课里注明出处。</li>
+          <li><strong>错题本与今日练习</strong>：做错的题隔 1 天、3 天、1 周再出现；每天一组练习先出到期该复习的题。经验值和连续学习天数记在这台设备上。</li>
+          <li><strong>每日棋局挑战</strong>：按新加坡日期发布，做题时不调用引擎或大模型。</li>
+          <li><strong>和电脑下棋</strong>：1 到 10 级难度，可选 Pikafish 或 ElephantEye 引擎；练习模式不限时、可悔棋，每步有本局讲解，棋谱自动保存。</li>
+          <li><strong>好友房与在线匹配</strong>：和朋友或在线对手下棋，也可以观战。</li>
+          <li><strong>推演与棋谱库</strong>：在棋盘上推演局面、写批注，看红黑双方的局势打分；自己的棋谱和推演保存在棋谱库里，多设备同步。</li>
+          <li><strong>多种棋盘与语言</strong>：轻量、立体、霓虹、星河等棋盘主题；界面有中文、English、Español、Français、Deutsch、Bahasa Indonesia、Tiếng Việt、ไทย、日本語、한국어。</li>
+        </ul>
+
+        <section lang="en">
+          <h2>Learn and play Xiangqi (Chinese chess)</h2>
+          <p>A web app for Chinese chess: a learning path from the rules to reviewing your own games, short micro-lessons of two or three minutes where every puzzle is checked by an engine and has exactly one good move (many positions come from master games, with sources), a mistakes book with spaced review and daily practice, a daily puzzle, games against the computer at levels 1 to 10 (Pikafish or ElephantEye), friend rooms and online matches, analysis with annotations and an evaluation score, and a game library that syncs across devices. It installs as an app and works offline for analysis. Sign in with an Integ.Life account to use it.</p>
+        </section>
+
+        <h2>常见问题</h2>
+        <dl>
+          <dt>需要安装吗？</dt>
+          <dd>不需要，在浏览器里打开就能用；也可以安装到桌面或手机主屏幕。</dd>
+          <dt>需要登录吗？</dt>
+          <dd>需要，用 Integ.Life 账号登录。每个账号的棋谱和推演彼此隔离。</dd>
+          <dt>没有网络能用吗？</dt>
+          <dd>可以推演、写批注，联网后自动同步；和电脑下棋、在线对局需要联网。</dd>
+        </dl>
+      </article>
+    </div>
   </body>
 </html>

@@ -1,0 +1,20 @@
+# Chinese Chess · 中国象棋 (chinese-chess.integ.life)
+
+> A web app to learn and play Xiangqi (Chinese chess): a learning path from the rules to reviewing your own games, short engine-checked micro-lessons, a daily puzzle, games against an engine, friend rooms and online matches, analysis with annotations, and a game library that syncs. Sign in with an Integ.Life account to use it. Part of Integ.Life.
+
+## What it does
+
+- Learning path in stages: mating patterns, tactics, opening systems, middlegame concepts, practical endgames, and more. Includes micro-lessons that practise one idea each and take two or three minutes.
+- Every lesson puzzle is checked with an engine and has exactly one good move; many positions come from master games, and the lesson names the source.
+- Mistakes book with spaced review (again after 1 day, 3 days, 1 week...), a daily practice set, XP and a learning streak kept on the device.
+- Daily puzzle (每日棋局挑战), published by Singapore date; no engine or language model is used while solving.
+- Play the computer at levels 1 to 10 (Pikafish or ElephantEye engine); practice mode has no clock, allows take-backs and explains each move; games are saved.
+- Friend rooms and online matchmaking; a game can be watched read-only through a shared link.
+- Analysis board with annotations and an evaluation score for both sides; a personal library of games and analyses, synced between devices.
+- Installable as an app (PWA); analysis and annotations work offline and sync when back online.
+- Interface in Chinese, English, Spanish, French, German, Indonesian, Vietnamese, Thai, Japanese and Korean; several board themes.
+
+## Links
+
+- [Home](https://chinese-chess.integ.life/): the app (routes are in the fragment, e.g. /#/course)
+- [Integ.Life](https://integ.life/): the family of sites this belongs to
