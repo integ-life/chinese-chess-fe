@@ -1,0 +1,22 @@
+On-device xiangqi engine used by chinese-chess.integ.life
+==========================================================
+
+Practice games against the computer, and the offline calculation coach, run
+ElephantEye 3.31 compiled to WebAssembly (files: eleeye.js, eleeye.wasm).
+
+ElephantEye - a Chinese Chess Program (UCCI Engine), "id version 3.31"
+Designed by Morning Yellow. Copyright (C) 2004-2012 www.xqbase.com
+Licensed under the GNU Lesser General Public License, version 2.1.
+Full licence text: ELEEYE-LICENSE.txt (in this directory).
+
+Corresponding source
+--------------------
+Upstream source:  https://github.com/xqbase/eleeye
+Pinned commit:    a9d3914e596da93a150d74af8967edecc0810ef7
+Our changes:      source/eleeye-wasm.patch  (two WebAssembly portability guards)
+WASM bridge:      source/wasm_bridge.cpp    (exports eleeye_init / eleeye_bestmove)
+Build recipe:     source/build.sh           (Emscripten 6.0.3, single-threaded, -O3)
+
+You may rebuild eleeye.wasm from the upstream source plus the files above and
+replace the copy served here; the web app loads it as an independent module
+(engine-lab/eleeye.js + eleeye.wasm) from a Web Worker.
