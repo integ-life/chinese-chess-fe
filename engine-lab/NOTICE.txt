@@ -1,8 +1,8 @@
 On-device xiangqi engine used by chinese-chess.integ.life
 ==========================================================
 
-Practice games against the computer, and the offline calculation coach, run
-ElephantEye 3.31 compiled to WebAssembly (files: eleeye.js, eleeye.wasm).
+The Engine Lab page runs ElephantEye 3.31 compiled to WebAssembly (files:
+eleeye.js, eleeye.wasm). Practice games use a different engine (/engine/).
 
 ElephantEye - a Chinese Chess Program (UCCI Engine), "id version 3.31"
 Designed by Morning Yellow. Copyright (C) 2004-2012 www.xqbase.com
